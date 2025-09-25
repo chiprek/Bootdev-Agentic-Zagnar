@@ -18,7 +18,7 @@ def main():
     if not args:
         print_title()
         print("\nNo arguments were passed.")
-        print('\nUsage: python main.py "Your prompt here in quotes"')
+        print('\nUsage: python main.py "Your prompt here in quotes"[--verbose]')
         print('\nExample: python main.py "How do I get attention from the opposite sex?"\n')
         sys.exit(1)
 
@@ -28,7 +28,7 @@ def main():
     user_prompt = " ".join(args)
 
     if verbose_response:
-        print(f"User promt: {user_prompt}\n")
+        print(f"User prompt: {user_prompt}\n")
 
     messages = [
             types.Content(role="user", parts=[types.Part(text=user_prompt)]),
